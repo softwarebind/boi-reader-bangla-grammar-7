@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "slug": "bangla-grammar-7",
+  "repo": "softwarebind/boi-reader-bangla-grammar-7",
+  "title": "বাংলা ব্যাকরণ ও নির্মিতি",
+  "subtitle": "সপ্তম শ্রেণি",
+  "classLevels": [
+    7
+  ],
+  "source": "NCTB",
+  "cover": "cover.webp",
+  "pageDir": "pages",
+  "pageCount": 128,
+  "totalPages": 128,
+  "licence": "SEE LICENSE.md",
+  "version": "v1",
+  "generatedAt": "2026-12-28T14:33:43.179Z"
+}
